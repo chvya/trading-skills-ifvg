@@ -1,0 +1,5 @@
+niveles,objetivo,rr_tipico,azar_pct,operaciones,acierto_pct,rr_medio,para_no_perder_pct,R_promedio,margen_desde,margen_hasta,R_total,cuenta_pct
+15M,plan,2.0,36.8,466,34.8,1.76,40.9,-0.167,-0.287,-0.048,-78.0,-33.0
+15M,cercano,2.0,38.3,483,33.5,2.36,43.7,-0.259,-0.385,-0.134,-125.2,-47.2
+5M,plan,1.57,39.5,559,37.7,1.59,44.3,-0.165,-0.269,-0.062,-92.4,-37.7
+5M,cercano,1.0,52.5,561,46.5,1.33,56.2,-0.183,-0.275,-0.091,-102.8,-40.7

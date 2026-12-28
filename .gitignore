@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+*.npz
+.DS_Store
+bitacora.csv

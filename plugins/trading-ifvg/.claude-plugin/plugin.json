@@ -1,0 +1,18 @@
+{
+  "name": "trading-ifvg",
+  "displayName": "Trading IFVG",
+  "version": "1.1.0",
+  "description": "Método IFVG de day trading en español: análisis de 1D a 5M, validación de entradas, marcado en OpenMarket, riesgo y bitácora. Una skill por tema.",
+  "author": {
+    "name": "chvya"
+  },
+  "keywords": [
+    "trading",
+    "forex",
+    "futuros",
+    "ict",
+    "smc",
+    "ifvg",
+    "top-down"
+  ]
+}

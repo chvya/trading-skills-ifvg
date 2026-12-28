@@ -1,0 +1,28 @@
+{
+  "name": "trading-skills-ifvg",
+  "owner": {
+    "name": "chvya"
+  },
+  "metadata": {
+    "description": "Skills en español para analizar de 1D a 5M, marcar, validar y registrar operaciones con un método de day trading ICT/SMC basado en el modelo IFVG",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "trading-ifvg",
+      "source": "./plugins/trading-ifvg",
+      "description": "Método IFVG de day trading: 31 skills por tema, análisis de 1D a 5M, marcado en OpenMarket, calculadora de tamaño y bitácora",
+      "version": "1.1.0",
+      "category": "finance",
+      "keywords": [
+        "trading",
+        "forex",
+        "futuros",
+        "ict",
+        "smc",
+        "ifvg",
+        "top-down"
+      ]
+    }
+  ]
+}

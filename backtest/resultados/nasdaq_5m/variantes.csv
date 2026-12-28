@@ -1,0 +1,9 @@
+variante,operaciones,acierto_pct,rr_medio,para_no_perder_pct,R_promedio,margen_desde,margen_hasta,R_total,cuenta_pct
+Regla de las skills,46,45.7,1.43,45.2,0.009,-0.328,0.346,0.4,0.1
+Zona también de 15M,65,40.0,1.46,43.9,-0.087,-0.364,0.191,-5.6,-2.9
+Dirección solo con 4H,102,50.0,1.42,45.9,0.09,-0.13,0.309,9.1,4.5
+Solo si el nivel más cercano paga 1:1,23,39.1,1.5,43.1,-0.097,-0.599,0.405,-2.2,-1.1
+Cerrar a los 15 minutos,46,54.3,1.43,51.5,0.027,-0.14,0.194,1.2,0.6
+Barrido de un nivel de 5M,33,42.4,1.42,45.4,-0.068,-0.466,0.33,-2.3,-1.2
+Barrido de un nivel de 1M,5,60.0,1.63,32.9,0.649,-0.54,1.838,3.2,1.6
+"Todo a la vez, con niveles de 5M y el objetivo más cercano",179,63.7,0.58,61.9,0.015,-0.059,0.089,2.7,1.3
